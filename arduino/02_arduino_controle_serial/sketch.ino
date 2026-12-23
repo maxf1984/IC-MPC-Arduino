@@ -23,6 +23,11 @@ void loop() {
       Serial.println("LED desligado");
     }
 
+    else if (comando == 's') {
+      Serial.print("Estado do LED: ");
+      Serial.println(digitalRead(LED_BUILTIN));
+    }
+
     else if (comando != '\n' && comando != '\r') {
       Serial.println("Comando invalido");
     }
